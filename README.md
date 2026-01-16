@@ -84,7 +84,7 @@ No additional setup is required.
 ![Strong Password](screenshots/strong-password.png)
 
 ### Perfect Password Example
-! [Perfect Password](screenshots/perfect-password.png)
+![Perfect Password](screenshots/perfect-password.png)
 
 ### Show / Hide Password
 ![Show Hide Password](screenshots/show-hide-password.png)
