@@ -1,11 +1,11 @@
-# 🔐 Password Strength Checker
+# Password Strength Checker
 
 A clean, modern web application that helps users create **stronger and more secure passwords** through real-time feedback.  
 The tool analyzes password strength based on security best practices and presents the results using an intuitive, pastel-themed UI.
 
 ---
 
-## ✨ Overview
+## Overview
 
 Passwords are the first line of defense in digital security.  
 This project focuses on making password validation **clear, interactive, and user-friendly**, without overwhelming the user.
@@ -17,7 +17,7 @@ The application evaluates passwords instantly and provides:
 
 ---
 
-## 🚀 Features
+## Features
 
 - Real-time password strength analysis
 - Animated strength bar with color indicators
@@ -33,7 +33,7 @@ The application evaluates passwords instantly and provides:
 
 ---
 
-## 🛠️ Tech Stack
+## Tech Stack
 
 - **HTML5** — Semantic, accessible structure  
 - **CSS3** — Flexbox layout, pastel theme, smooth transitions  
@@ -41,7 +41,7 @@ The application evaluates passwords instantly and provides:
 
 ---
 
-## 🔍 Password Evaluation Criteria
+## Password Evaluation Criteria
 
 Password strength is calculated based on the following rules:
 
@@ -55,7 +55,7 @@ Each criterion contributes to the overall strength score.
 
 ---
 
-## ▶️ How to Run the Project
+## How to Run the Project
 
 1. Clone or download this repository  
 2. Open the project folder  
@@ -69,7 +69,7 @@ No additional setup is required.
 
 ---
 
-## 📸 Screenshots
+## Screenshots
 
 ### Home Screen
 ![Home Screen](screenshots/home.png)
@@ -91,7 +91,7 @@ No additional setup is required.
 
 
 
-## 🌱 Future Enhancements
+## Future Enhancements
 
 - Password crack-time estimation
 - Common password blacklist detection
@@ -101,7 +101,7 @@ No additional setup is required.
 
 ---
 
-## 🎯 Why This Project?
+## Why This Project?
 
 This project was built to combine:
 - **Frontend development skills**
@@ -112,6 +112,6 @@ It demonstrates the ability to translate security concepts into a clear and appr
 
 ---
 
-## 📄 License
+## License
 
 This project was created for educational and portfolio purposes.
