@@ -1,0 +1,45 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Password Strength Checker</title>
+  <link rel="stylesheet" href="style.css" />
+</head>
+
+<body>
+  <main class="app">
+    <header class="app-header">
+      <h1>Check Your Password Strength</h1>
+      <p class="subtitle">Build stronger passwords with real-time feedback</p>
+    </header>
+
+    <section class="password-section">
+      <label for="password" class="input-label">Enter your password</label>
+
+      <div class="password-wrapper">
+        <input
+          type="password"
+          id="password"
+          class="password-input"
+          placeholder="Type your password"
+          autocomplete="off"
+        />
+
+        <button type="button" id="togglePassword" class="toggle-btn">
+          👁️
+        </button>
+      </div>
+
+      <div class="strength-bar">
+        <div class="strength-bar-fill" id="strengthBar"></div>
+      </div>
+
+      <p id="strengthText" class="strength-text"></p>
+      <ul id="tips" class="tips-list"></ul>
+    </section>
+  </main>
+
+  <script src="script.js"></script>
+</body>
+</html>
